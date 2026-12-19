@@ -1,22 +1,38 @@
-# Byte-compiled / optimized / DLL files
+# Environnements virtuels
+.venv/
+venv/
+env/
+.python-version
+
+# Caches Python
 __pycache__/
 *.py[cod]
-*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
 
-# Environments
-.env
-.venv
-env/
-venv/
-ENV/
-
-# IDE & Editor settings
-.vscode/
+# IDE
 .idea/
-*.swp
-*.swo
-
-# OS files
-Thumbs.db
-Desktop.ini
+.vscode/
 .DS_Store
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+
+# Aucun XML hors de docs/ et data/raw/
+*.xml
+!docs/**/*.xml
+!data/raw/*.xml
+
+# Dossier de travail du viewer 3D : contient des données dérivées du partenaire
+ecar-viewer/
+presentation/onepager
+presentation/supports
